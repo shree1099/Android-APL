@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Tourism" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Apply the custom font family to the whole app -->
+        <item name="android:fontFamily">@font/poppins</item>
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/elegant_accent</item>
+        <item name="colorOnPrimary">@color/elegant_accent_dark</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/elegant_dark_background</item>
+        <!-- Customize your theme here. -->
+    </style>
+    <style name="Theme.Tourism" parent="Base.Theme.Tourism" />
+</resources>

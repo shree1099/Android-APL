@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "186821272569",
+    "project_id": "kolhapur-tourism-app",
+    "storage_bucket": "kolhapur-tourism-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:186821272569:android:6dbf9a2c01ff1e2c8f5328",
+        "android_client_info": {
+          "package_name": "com.example.tourism"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-RgR-gP0M5P7YGlpDVl2GxTGyxmeUaaA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

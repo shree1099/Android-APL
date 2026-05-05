@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- New Elegant Dark Theme Colors -->
+    <color name="elegant_dark_background">#0F172A</color> <!-- Deep Midnight Blue -->
+    <color name="elegant_surface">#1E293B</color> <!-- Slightly lighter Slate Blue for cards -->
+    <color name="elegant_text_primary">#E2E8F0</color> <!-- Soft white for primary text -->
+    <color name="elegant_text_secondary">#94A3B8</color> <!-- Light gray for secondary text -->
+    <color name="elegant_accent">#A78BFA</color> <!-- A soft, elegant Lavender accent -->
+    <color name="elegant_accent_dark">#312E71</color> <!-- A deeper purple for contrast -->
+</resources>
